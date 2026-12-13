@@ -1,0 +1,489 @@
+{
+  "pinned_ca_verified": true,
+  "host": "192.168.1.100",
+  "model": "HW-Q990F",
+  "probes": {
+    "switch.binary": {
+      "payload": {
+        "value": true
+      },
+      "seqId": "1",
+      "type": "response.switch.binary",
+      "version": 1
+    },
+    "audio": {
+      "payload": {
+        "mute": false,
+        "volume": 11
+      },
+      "seqId": "2",
+      "type": "response.audio",
+      "version": 1
+    },
+    "soundmode": {
+      "payload": {
+        "x.com.samsung.networkaudio.displayStatus": "SHOW",
+        "x.com.samsung.networkaudio.soundmode": "adaptive sound",
+        "x.com.samsung.networkaudio.supportedSoundmode": [
+          "standard",
+          "surround",
+          "game pro",
+          "adaptive sound"
+        ]
+      },
+      "seqId": "3",
+      "type": "response.soundmode",
+      "version": 1
+    },
+    "soundFrom": {
+      "payload": {
+        "x.com.samsung.networkaudio.name": "External Device",
+        "x.com.samsung.networkaudio.sbMode": 3,
+        "x.com.samsung.networkaudio.soundFrom": {
+          "connectionType": "HDMI 1",
+          "deviceType": 4,
+          "di": "",
+          "duid": "",
+          "groupName": "",
+          "ip": "",
+          "mac": "",
+          "name": "External Device",
+          "sbMode": 3,
+          "status": 1
+        }
+      },
+      "seqId": "4",
+      "type": "response.soundFrom",
+      "version": 1
+    },
+    "lastConnections": {
+      "payload": {
+        "x.com.samsung.networkaudio.lastConnections": [
+          {
+            "connectionType": "D-IN",
+            "deviceType": 4,
+            "di": "",
+            "duid": "",
+            "groupName": "",
+            "ip": "",
+            "mac": "",
+            "name": "External Device",
+            "sbMode": 1,
+            "status": 0
+          },
+          {
+            "connectionType": "TV ARC/eARC",
+            "deviceType": 4,
+            "di": "",
+            "duid": "",
+            "groupName": "",
+            "ip": "",
+            "mac": "",
+            "name": "External Device",
+            "sbMode": 25,
+            "status": 0
+          },
+          {
+            "connectionType": "HDMI 1",
+            "deviceType": 4,
+            "di": "",
+            "duid": "",
+            "groupName": "",
+            "ip": "",
+            "mac": "",
+            "name": "External Device",
+            "sbMode": 3,
+            "status": 1
+          },
+          {
+            "connectionType": "HDMI 2",
+            "deviceType": 4,
+            "di": "",
+            "duid": "",
+            "groupName": "",
+            "ip": "",
+            "mac": "",
+            "name": "External Device",
+            "sbMode": 21,
+            "status": 0
+          },
+          {
+            "connectionType": "WIFI",
+            "deviceType": 8,
+            "di": "",
+            "duid": "",
+            "groupName": "",
+            "ip": "",
+            "mac": "",
+            "name": "Google Cast",
+            "sbMode": 30,
+            "status": 0
+          },
+          {
+            "connectionType": "WIFI",
+            "deviceType": 7,
+            "di": "",
+            "duid": "",
+            "groupName": "",
+            "ip": "",
+            "mac": "",
+            "name": "AirPlay",
+            "sbMode": 29,
+            "status": 1
+          }
+        ]
+      },
+      "seqId": "5",
+      "type": "response.lastConnections",
+      "version": 1
+    },
+    "woofer": {
+      "payload": {
+        "x.com.samsung.networkaudio.connection": "on",
+        "x.com.samsung.networkaudio.idset": "complete",
+        "x.com.samsung.networkaudio.idsetSupported": [
+          "start",
+          "reset"
+        ],
+        "x.com.samsung.networkaudio.woofer": 4
+      },
+      "seqId": "6",
+      "type": "response.woofer",
+      "version": 1
+    },
+    "eq": {
+      "payload": {
+        "x.com.samsung.networkaudio.EQband": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "x.com.samsung.networkaudio.EQname": "NONE",
+        "x.com.samsung.networkaudio.action": "setEQmode",
+        "x.com.samsung.networkaudio.supportedList": [
+          "NONE",
+          "POP",
+          "JAZZ",
+          "CLASSIC"
+        ]
+      },
+      "seqId": "7",
+      "type": "response.eq",
+      "version": 1
+    },
+    "channelVolume": {
+      "payload": {
+        "x.com.samsung.networkaudio.channelVolume": [
+          {
+            "name": "Spk_Center",
+            "status": 1,
+            "value": 0
+          },
+          {
+            "name": "Spk_Side",
+            "status": 1,
+            "value": 0
+          },
+          {
+            "name": "Spk_Wide",
+            "status": 1,
+            "value": 0
+          },
+          {
+            "name": "Spk_Front_Top",
+            "status": 1,
+            "value": 0
+          },
+          {
+            "name": "Spk_Rear",
+            "status": 1,
+            "value": 0
+          },
+          {
+            "name": "Spk_Rear_Top",
+            "status": 1,
+            "value": 0
+          },
+          {
+            "name": "Spk_Rear_Side",
+            "status": 1,
+            "value": 0
+          }
+        ],
+        "x.com.samsung.networkaudio.isSupported": 1
+      },
+      "seqId": "8",
+      "type": "response.channelVolume",
+      "version": 1
+    },
+    "soundsetting": {
+      "_error": "timeout waiting for s2m.av.soundsetting reply (type=get.soundsetting)"
+    },
+    "spacefitSound": {
+      "payload": {
+        "x.com.samsung.networkaudio.spacefitSound": -1
+      },
+      "seqId": "10",
+      "type": "response.spacefitSound",
+      "version": 1
+    },
+    "symphony": {
+      "payload": {
+        "x.com.samsung.networkaudio.isSupported": 1,
+        "x.com.samsung.networkaudio.symphonyConfiguration": {
+          "FC": "none",
+          "FL": "none",
+          "FR": "none",
+          "RC": "none",
+          "RL": "none",
+          "RR": "none",
+          "status": "off"
+        },
+        "x.com.samsung.networkaudio.symphonyStatus": 1
+      },
+      "seqId": "11",
+      "type": "response.symphony",
+      "version": 1
+    },
+    "advancedaudio": {
+      "payload": {
+        "x.com.samsung.networkaudio.bassboost": 0,
+        "x.com.samsung.networkaudio.moderatebass": 0,
+        "x.com.samsung.networkaudio.nightmode": 0,
+        "x.com.samsung.networkaudio.virtual": 0,
+        "x.com.samsung.networkaudio.voiceamplifier": 0
+      },
+      "seqId": "12",
+      "type": "response.advancedaudio",
+      "version": 1
+    },
+    "audiosync": {
+      "payload": {
+        "x.com.samsung.networkaudio.audiosync": 100,
+        "x.com.samsung.networkaudio.isSupported": 1
+      },
+      "seqId": "13",
+      "type": "response.audiosync",
+      "version": 1
+    },
+    "mic": {
+      "payload": {
+        "x.com.samsung.networkaudio.micsupport": 0
+      },
+      "seqId": "14",
+      "type": "response.mic",
+      "version": 1
+    },
+    "activeVoiceAmplifier": {
+      "payload": {
+        "x.com.samsung.networkaudio.activeVoiceAmplifier": -1
+      },
+      "seqId": "15",
+      "type": "response.activeVoiceAmplifier",
+      "version": 1
+    },
+    "audioPrompt": {
+      "payload": {
+        "x.com.samsung.networkaudio.audioPrompt": false,
+        "x.com.samsung.networkaudio.language": "ENG",
+        "x.com.samsung.networkaudio.supportedList": [
+          "ENG",
+          "DEU",
+          "FRA",
+          "KOR",
+          "SPA",
+          "ENG_UK",
+          "ITA"
+        ]
+      },
+      "seqId": "16",
+      "type": "response.audioPrompt",
+      "version": 1
+    },
+    "btPairingMode": {
+      "payload": {
+        "x.com.samsung.networkaudio.btAppReady": true,
+        "x.com.samsung.networkaudio.pairingMode": false
+      },
+      "seqId": "17",
+      "type": "response.btPairingMode",
+      "version": 1
+    },
+    "devicedetail": {
+      "payload": {
+        "devicename": "Q-Series Soundbar"
+      },
+      "seqId": "18",
+      "type": "response.devicedetail",
+      "version": 1
+    },
+    "deviceinfo": {
+      "payload": {
+        "x.com.samsung.networkaudio.blemac": "00:11:22:33:44:55",
+        "x.com.samsung.networkaudio.bluetoothmac": "00:11:22:33:44:55",
+        "x.com.samsung.networkaudio.buyercode": "XN",
+        "x.com.samsung.networkaudio.hwduid": "SAMPLEHWDUID1",
+        "x.com.samsung.networkaudio.ptopmac": "02:11:22:33:44:54",
+        "x.com.samsung.networkaudio.serialnumber": "SAMPLE000000001",
+        "x.com.samsung.networkaudio.uniquedevicenumber": "",
+        "x.com.samsung.networkaudio.wifimac": ""
+      },
+      "seqId": "19",
+      "type": "response.deviceinfo",
+      "version": 1
+    },
+    "versionInfo": {
+      "payload": {
+        "x.com.samsung.networkaudio.dialVersion": "none",
+        "x.com.samsung.networkaudio.micomVersion": "16"
+      },
+      "seqId": "20",
+      "type": "response.versionInfo",
+      "version": 1
+    },
+    "autoUpdate": {
+      "payload": {
+        "x.com.samsung.networkaudio.autoUpdate": "on"
+      },
+      "seqId": "21",
+      "type": "response.autoUpdate",
+      "version": 1
+    },
+    "swUpdate": {
+      "payload": {
+        "x.com.samsung.networkaudio.updateAvailable": "available",
+        "x.com.samsung.networkaudio.updateErrorEvent": "HTTP404",
+        "x.com.samsung.networkaudio.updateProgress": 0,
+        "x.com.samsung.networkaudio.updateStatus": "stop",
+        "x.com.samsung.networkaudio.updateVersion": "1103.1"
+      },
+      "seqId": "22",
+      "type": "response.swUpdate",
+      "version": 2
+    },
+    "mediaPlayback": {
+      "payload": {
+        "x.com.st.mediaPlayback.modes": "stop",
+        "x.com.st.mediaPlayback.supportedModes": [
+          "play",
+          "pause",
+          "stop"
+        ]
+      },
+      "seqId": "23",
+      "type": "response.mediaPlayback",
+      "version": 1
+    },
+    "musicInfo": {
+      "payload": {
+        "x.com.samsung.networkaudio.musicInfo.contentProviderName": "",
+        "x.com.samsung.networkaudio.musicInfo.controlNext": "",
+        "x.com.samsung.networkaudio.musicInfo.controlPlay": "",
+        "x.com.samsung.networkaudio.musicInfo.controlPrev": ""
+      },
+      "seqId": "24",
+      "type": "response.musicInfo",
+      "version": 1
+    },
+    "audioTrackData": {
+      "payload": {
+        "x.com.st.audioTrackData.album": "",
+        "x.com.st.audioTrackData.artist": "",
+        "x.com.st.audioTrackData.duration": 0,
+        "x.com.st.audioTrackData.station": "",
+        "x.com.st.audioTrackData.thumbnail": "",
+        "x.com.st.audioTrackData.title": ""
+      },
+      "seqId": "25",
+      "type": "response.audioTrackData",
+      "version": 1
+    },
+    "playerinfo": {
+      "payload": {
+        "codecinfo": "STEREO PCM"
+      },
+      "seqId": "26",
+      "type": "response.playerinfo",
+      "version": 1
+    },
+    "instantmusicplay": {
+      "_error": "timeout waiting for s2m.av.instantmusicplay reply (type=get.instantmusicplay)"
+    },
+    "googlesupport": {
+      "payload": {
+        "x.com.samsung.networkaudio.chromecastsupport": 1,
+        "x.com.samsung.networkaudio.chromecastversion": 2,
+        "x.com.samsung.networkaudio.googletosagreement": 1,
+        "x.com.samsung.networkaudio.googleusagereport": 0
+      },
+      "seqId": "28",
+      "type": "response.googlesupport",
+      "version": 1
+    },
+    "vasupport": {
+      "payload": {
+        "x.com.samsung.networkaudio.defaultVA": "",
+        "x.com.samsung.networkaudio.supportedVA": [
+          "none"
+        ],
+        "x.com.samsung.networkaudio.vasupport": 0
+      },
+      "seqId": "29",
+      "type": "response.vasupport",
+      "version": 1
+    },
+    "customstereo": {
+      "_error": "timeout waiting for s2m.av.customstereo reply (type=get.customstereo)"
+    },
+    "groupinfo": {
+      "payload": {
+        "capability": [
+          "single",
+          "group",
+          "directAudio"
+        ],
+        "channel": "all",
+        "configuration": "SINGLESPK",
+        "groupName": "",
+        "isSupported": false,
+        "masterName": "",
+        "maxGroupSize": 12,
+        "role": "none",
+        "slaveCount": 0,
+        "status": "single",
+        "stereoBalance": 0,
+        "stereoType": ""
+      },
+      "seqId": "31",
+      "type": "response.groupinfo",
+      "version": 1
+    },
+    "tone": {
+      "payload": {
+        "x.com.samsung.networkaudio.bass": 0,
+        "x.com.samsung.networkaudio.treble": 0
+      },
+      "seqId": "32",
+      "type": "response.tone",
+      "version": 1
+    },
+    "audiofeedback": {
+      "payload": {},
+      "seqId": "33",
+      "type": "response.audiofeedback",
+      "version": 1
+    },
+    "networkInfo": {
+      "payload": {
+        "result": "success"
+      },
+      "seqId": "34",
+      "type": "response.networkInfo",
+      "version": 1
+    }
+  }
+}

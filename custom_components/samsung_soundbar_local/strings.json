@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Samsung Soundbar (Local MSF)",
+        "description": "Enter the soundbar IP address and its MSF token (obtained via BLE reqMSFToken).",
+        "data": {
+          "host": "Host / IP Address",
+          "name": "Display Name",
+          "token": "MSF Token",
+          "uuid": "Client UUID (optional)",
+          "insecure_ssl": "Skip Samsung CA verification"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect or authenticate to the soundbar over MSF (:8002)."
+    },
+    "abort": {
+      "already_configured": "This Samsung Soundbar is already configured.",
+      "no_host": "Discovery did not provide a host IP."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Samsung Soundbar Options",
+        "data": {
+          "token": "MSF Token",
+          "poll_interval": "Fallback Poll Interval (seconds)",
+          "insecure_ssl": "Skip Samsung CA verification"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+set_device_name:
+  name: Set Device Name
+  description: Rename the Samsung Soundbar on the local network.
+  fields:
+    name:
+      name: Name
+      description: New display name for the soundbar.
+      required: true
+      selector:
+        text:
+
+set_channel_volume:
+  name: Set Channel Volume
+  description: Set an individual speaker channel level (-6 to +6 dB).
+  fields:
+    channel:
+      name: Channel
+      description: Speaker channel key (e.g. Spk_Center, Spk_Rear, Spk_Front_Top).
+      required: true
+      selector:
+        text:
+    value:
+      name: Level
+      description: Level in dB (-6 to 6).
+      required: true
+      selector:
+        number:
+          min: -6
+          max: 6
+          step: 1
+
+set_eq_band:
+  name: Set EQ Band
+  description: Adjust one band (0..6) of the 7-band equalizer (-6 to +6 dB).
+  fields:
+    band_index:
+      name: Band Index
+      description: 0=150Hz, 1=300Hz, 2=600Hz, 3=1.2kHz, 4=2.5kHz, 5=5kHz, 6=10kHz.
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 6
+          step: 1
+    value:
+      name: Level
+      description: Band level (-6 to 6).
+      required: true
+      selector:
+        number:
+          min: -6
+          max: 6
+          step: 1
+
+set_group_config:
+  name: Set Multi-Speaker Group Config
+  description: Send a multi-speaker group configuration payload.
+  fields:
+    config:
+      name: Config
+      description: Raw group configuration dictionary.
+      required: true
+      selector:
+        object:
+
+send_raw_command:
+  name: Send Raw MSF Command
+  description: Send an arbitrary m2s.av.<feature> command over the MSF WebSocket.
+  fields:
+    feature:
+      name: Feature
+      description: MSF feature suffix (e.g. audio, soundmode, advancedaudio).
+      required: true
+      selector:
+        text:
+    command_type:
+      name: Command Type
+      description: Command verb (e.g. get.audio, set.soundmode).
+      required: true
+      selector:
+        text:
+    payload:
+      name: Payload
+      description: JSON payload object.
+      required: false
+      selector:
+        object:
+    expect_payload:
+      name: Wait for Reply
+      required: false
+      default: false
+      selector:
+        boolean:
