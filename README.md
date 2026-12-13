@@ -6,7 +6,7 @@ Full local LAN control for Samsung Q-series soundbars (tested on **HW-Q990F**) o
 - **Real-time push updates** (`s2m.av.*`) with 30 s fallback polling, automatic reconnect, and standby grace handling.
 - **Clean-room open source**: zero vendor-owned certificates or keys are bundled in this repository.
 
-<img width="519" height="739" alt="Samsung Soundbar Lovelace Card" src="https://github.com/user-attachments/assets/bd69527d-a80d-4946-8b7c-7f11fbe0d9c0" />
+<img width="516" height="739" alt="image" src="https://github.com/user-attachments/assets/1a084955-0e93-453f-9d15-437aead9cb32" />
 
 ---
 
