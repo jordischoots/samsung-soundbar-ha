@@ -103,7 +103,7 @@ class Soundbar:
         await self.client.request(
             Feature.SOUNDMODE,
             "set.soundmode",
-            {"soundmode": mode},
+            {Attr.SOUNDMODE: mode},
             expect_payload=False,
         )
 

@@ -326,7 +326,7 @@ class TestReviewFindingsMsfClient(unittest.IsolatedAsyncioTestCase):
         await sb.media_previous()
 
         sent = [(m["params"]["event"], json.loads(m["params"]["data"])) for m in ws.sent]
-        self.assertEqual(sent[0], ("m2s.av.soundmode", {"type": "set.soundmode", "seqId": "1", "payload": {"soundmode": "surround"}}))
+        self.assertEqual(sent[0], ("m2s.av.soundmode", {"type": "set.soundmode", "seqId": "1", "payload": {Attr.SOUNDMODE: "surround"}}))
         self.assertEqual(sent[1][0], "m2s.av.mediaTrackControl")
         self.assertEqual(sent[2][0], "m2s.av.mediaTrackControl")
         await client.close()
